@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ashmi | Shop</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body { font-family:Poppins; background:#f8f4ff; margin:0; }
+header, footer { background:#b57edc; color:white; text-align:center; padding:15px; }
+.products { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; padding:30px; }
+.card { background:white; width:260px; padding:15px; border-radius:15px; box-shadow:0 5px 15px #d8b4ff; text-align:center; }
+.card img { width:100%; border-radius:10px; }
+button { background:#6a0dad; color:white; padding:8px 12px; border:none; border-radius:8px; cursor:pointer; margin-top:5px; }
+.cart { text-align:center; font-weight:bold; margin:20px; color:#6a0dad; }
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>Ashmi Shop</h2>
+</header>
+
+<div class="cart">
+Cart Items: <span id="count">0</span>
+</div>
+
+<section class="products">
+
+<div class="card">
+<!-- Replace below src with real Pinterest image link -->
+<img src="IMAGE_LINK_1_HERE.jpg">
+<h3>Lilac Dress</h3>
+<p>₹1799</p>
+<button onclick="add()">Add to Cart</button>
+<br>
+<a href="https://wa.me/919999999999?text=I want to order Lilac Dress">
+<button>Order on WhatsApp</button>
+</a>
+</div>
+
+<div class="card">
+<img src="IMAGE_LINK_2_HERE.jpg">
+<h3>Floral Top</h3>
+<p>₹999</p>
+<button onclick="add()">Add to Cart</button>
+<br>
+<a href="https://wa.me/919999999999?text=I want to order Floral Top">
+<button>Order on WhatsApp</button>
+</a>
+</div>
+
+<div class="card">
+<img src="IMAGE_LINK_3_HERE.jpg">
+<h3>Co-ord Set</h3>
+<p>₹2199</p>
+<button onclick="add()">Add to Cart</button>
+<br>
+<a href="https://wa.me/919999999999?text=I want to order Co-ord Set">
+<button>Order on WhatsApp</button>
+</a>
+</div>
+
+</section>
+
+<center>
+<button onclick="pay()">Proceed to Payment</button>
+</center>
+
+<footer>
+© 2026 Ashmi
+</footer>
+
+<script>
+let c=0;
+function add(){
+c++;
+document.getElementById("count").innerText=c;
+}
+function pay(){
+alert("Redirecting to Payment Gateway 💜");
+window.location.href="payment.html";
+}
+</script>
+
+</body>
+</html>
